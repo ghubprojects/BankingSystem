@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="src/API/API.csproj" />
+  <Project Path="src/AppHost/AppHost.csproj" />
+  <Project Path="src/Infrastructure/Infrastructure.csproj" Id="e14a36d3-3f55-48d6-8c75-521de59ce981" />
+  <Project Path="src/IntegrationTests/IntegrationTests.csproj" Id="d5f856a5-70e5-4d31-a290-e24c63907d4b" />
+  <Project Path="src/MigrationService/MigrationService.csproj" />
+  <Project Path="src/ServiceDefaults/ServiceDefaults.csproj" />
+  <Project Path="src/UnitTests/UnitTests.csproj" Id="f4abb92a-0598-4afb-ac7a-af32c3b90e07" />
+</Solution>
